@@ -1,0 +1,6 @@
+{ "rules": { "rank": { ".read": true, "$name": {
+  ".write": "newData.exists() && $name.length <= 14",
+  ".validate": "newData.hasChildren(['wins','losses'])",
+  "wins": { ".validate": "newData.isNumber() && newData.val() >= (data.exists() ? data.val() : 0) && newData.val() <= (data.exists() ? data.val() : 0) + 1" },
+  "losses": { ".validate": "newData.isNumber() && newData.val() >= (data.exists() ? data.val() : 0) && newData.val() <= (data.exists() ? data.val() : 0) + 1" },
+  "$other": { ".validate": false } } } } }
