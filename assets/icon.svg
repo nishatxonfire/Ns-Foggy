@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><clipPath id="r"><rect width="512" height="512" rx="104"/></clipPath><g clip-path="url(#r)">
+  <!-- Foggy Smash, the browser tab's icon (assets/icon/icon-full.svg is the full one): a shuttlecock smashed down through the fog, under a bare bulb, on a winter night. -->
+  <defs>
+    <radialGradient id="night" cx=".22" cy=".18" r="1">
+      <stop offset="0" stop-color="#3a3326"/><stop offset=".45" stop-color="#1a1f2a"/><stop offset="1" stop-color="#0d1017"/>
+    </radialGradient>
+    <radialGradient id="bulb" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff3c4"/><stop offset=".18" stop-color="#ffd56b" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skirt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9cfb8"/><stop offset=".45" stop-color="#fffaf0"/><stop offset="1" stop-color="#cfc4ac"/>
+    </linearGradient>
+    <linearGradient id="streak" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#f3e9d2" stop-opacity=".85"/><stop offset="1" stop-color="#f3e9d2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="512" height="512" rx="104" fill="url(#night)"/>
+  <circle cx="112" cy="100" r="124" fill="url(#bulb)"/>
+  <circle cx="112" cy="100" r="15" fill="#fff8dc"/>
+  <!-- fog drifting across the lane -->
+  <g filter="url(#soft)" fill="#c9d2e0">
+    <ellipse cx="150" cy="400" rx="230" ry="38" opacity=".22"/>
+    <ellipse cx="380" cy="456" rx="220" ry="34" opacity=".18"/>
+    <ellipse cx="90" cy="230" rx="160" ry="26" opacity=".1"/>
+  </g>
+  <!-- the shuttle, cork first, diving to the lower left -->
+  <g transform="translate(262 252) scale(1.06) rotate(38) translate(-256 -214)">
+    <path d="M150 140 Q167 122 184 138 Q201 120 218 136 Q235 118 256 134 Q277 118 294 136 Q311 120 328 138 Q345 122 362 140 L300 352 H212 Z" fill="url(#skirt)"/>
+    <path d="M184 138 L228 352M218 136 L242 352M256 134 V352M294 136 L270 352M328 138 L284 352" stroke="#b9ae96" stroke-width="5" fill="none" opacity=".8"/>
+    <path d="M177 236 H335M196 298 H316" stroke="#e0392b" stroke-width="9" stroke-linecap="round"/>
+    <path d="M208 344 H304 V366 A48 48 0 0 1 208 366 Z" fill="#fffaf0"/>
+    <path d="M208 344 H304 V362 H208 Z" fill="#e0392b"/>
+  </g>
+</g></svg>
